@@ -1,12 +1,12 @@
 name = "miller"
-version = "6.23.0"
+version = "6.23.1"
 description = "Miller is like awk, sed, cut, join, and sort for name-indexed data such as CSV, TSV, and tabular JSON"
 homepage = "https://miller.readthedocs.io"
 license = ""
 tags = []
 arch = "x64"
-url = "https://github.com/johnkerl/miller/releases/download/v6.23.0/miller-6.23.0-windows-amd64.zip"
-sha256 = "8192fbc5e959637f4112b34dcfdc518c1b59701bc34777ca528dc749ece15a1a"
+url = "https://github.com/johnkerl/miller/releases/download/v6.23.1/miller-6.23.1-windows-amd64.zip"
+sha256 = "260ce6677d62a4ebd527211b7279d020192cf9365deb33548e3d51c70066cf2d"
 extract = "zip"
 strip_components = 1
 fonts = []

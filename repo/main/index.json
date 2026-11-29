@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-11-28T11:29:39.780287600+00:00",
+  "generated_at": "2026-11-29T11:39:46.680764700+00:00",
   "packages": [
     {
       "name": "actionlint",
@@ -363,7 +363,7 @@
     },
     {
       "name": "delta",
-      "version": "0.22.0",
+      "version": "0.23.0",
       "description": "Syntax-highlighting pager for git, diff, and grep output",
       "homepage": "https://github.com/dandavison/delta",
       "license": "MIT",
@@ -373,8 +373,8 @@
         "pager"
       ],
       "arch": "x64",
-      "url": "https://github.com/dandavison/delta/releases/download/0.22.0/delta-0.22.0-x86_64-pc-windows-msvc.zip",
-      "sha256": "c9e1eb86cceaa4713c47bdeb4ce2476b78ac7f1082dac8b9cb66cad508cbdd5c",
+      "url": "https://github.com/dandavison/delta/releases/download/0.23.0/delta-0.23.0-x86_64-pc-windows-msvc.zip",
+      "sha256": "8dafc839dec532f0c6aab7cbbdb346d61f86774f27a910e0d3ecc1e36a5c2423",
       "extract": "zip",
       "strip_components": 1,
       "bin": [
@@ -1291,14 +1291,14 @@
     },
     {
       "name": "miller",
-      "version": "6.23.0",
+      "version": "6.23.1",
       "description": "Miller is like awk, sed, cut, join, and sort for name-indexed data such as CSV, TSV, and tabular JSON",
       "homepage": "https://miller.readthedocs.io",
       "license": "",
       "tags": [],
       "arch": "x64",
-      "url": "https://github.com/johnkerl/miller/releases/download/v6.23.0/miller-6.23.0-windows-amd64.zip",
-      "sha256": "8192fbc5e959637f4112b34dcfdc518c1b59701bc34777ca528dc749ece15a1a",
+      "url": "https://github.com/johnkerl/miller/releases/download/v6.23.1/miller-6.23.1-windows-amd64.zip",
+      "sha256": "260ce6677d62a4ebd527211b7279d020192cf9365deb33548e3d51c70066cf2d",
       "extract": "zip",
       "strip_components": 1,
       "bin": [
