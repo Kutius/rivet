@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-01T20:37:07.156998+00:00",
+  "generated_at": "2026-12-03T01:47:59.104661700+00:00",
   "packages": [
     {
       "name": "actionlint",
@@ -1195,14 +1195,14 @@
     },
     {
       "name": "lazygit",
-      "version": "0.66.3",
+      "version": "0.67.0",
       "description": "simple terminal UI for git commands",
       "homepage": "https://github.com/jesseduffield/lazygit",
       "license": "MIT",
       "tags": [],
       "arch": "x64",
-      "url": "https://github.com/jesseduffield/lazygit/releases/download/v0.66.3/lazygit_0.66.3_windows_x86_64.zip",
-      "sha256": "a76fe17339fd387c20addc09060f07c240e4b20a9f55fee4ad7c86a251c0741e",
+      "url": "https://github.com/jesseduffield/lazygit/releases/download/v0.67.0/lazygit_0.67.0_windows_x86_64.zip",
+      "sha256": "beda3b6aa59d78224264d2b98748c231bb34b66525e5553b66af7c854a64a24e",
       "extract": "zip",
       "strip_components": null,
       "bin": [
@@ -1314,14 +1314,14 @@
     },
     {
       "name": "mise",
-      "version": "2026.12.0",
+      "version": "2026.12.1",
       "description": "dev tools, env vars, task runner",
       "homepage": "https://mise.jdx.dev",
       "license": "MIT",
       "tags": [],
       "arch": "x64",
-      "url": "https://github.com/jdx/mise/releases/download/v2026.12.0/mise-v2026.12.0-windows-x64.zip",
-      "sha256": "d944e6a35c05c52426b4461621acc181a97c92e48630d4e15f6c8364d1e85eb5",
+      "url": "https://github.com/jdx/mise/releases/download/v2026.12.1/mise-v2026.12.1-windows-x64.zip",
+      "sha256": "7f1fe5e4d1d0af60111bd954508033c39e6ad2a4364e83d93a26dcf504b40cd5",
       "extract": "zip",
       "strip_components": 1,
       "bin": [
@@ -1678,14 +1678,14 @@
     },
     {
       "name": "task",
-      "version": "3.54.0",
+      "version": "3.55.0",
       "description": "A fast, cross-platform build tool inspired by Make, designed for modern workflows.",
       "homepage": "https://taskfile.dev",
       "license": "MIT",
       "tags": [],
       "arch": "x64",
-      "url": "https://github.com/go-task/task/releases/download/v3.54.0/task_windows_amd64.zip",
-      "sha256": "837f42f71899ea41d07a47acc81d4d6ea80cb41c68292345f915c656473efcb7",
+      "url": "https://github.com/go-task/task/releases/download/v3.55.0/task_windows_amd64.zip",
+      "sha256": "f2f584bb9707daddd351c60e95f18ccee0d9215e95153364a09d78a08a9e5a4c",
       "extract": "zip",
       "strip_components": null,
       "bin": [
@@ -1797,14 +1797,14 @@
     },
     {
       "name": "uv",
-      "version": "0.13.11",
+      "version": "0.13.12",
       "description": "An extremely fast Python package and project manager, written in Rust.",
       "homepage": "https://docs.astral.sh/uv",
       "license": "Apache-2.0",
       "tags": [],
       "arch": "x64",
-      "url": "https://github.com/astral-sh/uv/releases/download/0.13.11/uv-x86_64-pc-windows-msvc.zip",
-      "sha256": "a3d41202a941be98284f1bd00dd469e9a2450e2207885b1db85b8680ba843b8b",
+      "url": "https://github.com/astral-sh/uv/releases/download/0.13.12/uv-x86_64-pc-windows-msvc.zip",
+      "sha256": "12c4aa5774d2924cbc8b9b7a6b351951f9dfc5d7f11995742ed558434114bd1d",
       "extract": "zip",
       "strip_components": null,
       "bin": [

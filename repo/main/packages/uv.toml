@@ -1,12 +1,12 @@
 name = "uv"
-version = "0.13.11"
+version = "0.13.12"
 description = "An extremely fast Python package and project manager, written in Rust."
 homepage = "https://docs.astral.sh/uv"
 license = "Apache-2.0"
 tags = []
 arch = "x64"
-url = "https://github.com/astral-sh/uv/releases/download/0.13.11/uv-x86_64-pc-windows-msvc.zip"
-sha256 = "a3d41202a941be98284f1bd00dd469e9a2450e2207885b1db85b8680ba843b8b"
+url = "https://github.com/astral-sh/uv/releases/download/0.13.12/uv-x86_64-pc-windows-msvc.zip"
+sha256 = "12c4aa5774d2924cbc8b9b7a6b351951f9dfc5d7f11995742ed558434114bd1d"
 extract = "zip"
 fonts = []
 depends = []
