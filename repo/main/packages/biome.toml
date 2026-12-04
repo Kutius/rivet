@@ -1,12 +1,12 @@
 name = "biome"
-version = "2.6.9"
+version = "2.6.10"
 description = "A toolchain for web projects, aimed to provide functionalities to maintain them. Biome offers formatter and linter, usable via CLI and LSP."
 homepage = "https://biomejs.dev"
 license = "Apache-2.0"
 tags = []
 arch = "x64"
-url = "https://github.com/biomejs/biome/releases/download/%40biomejs/biome%402.6.9/biome-win32-x64.exe"
-sha256 = "12ecf4622bd324046a4e2f0f469fb7c79254d77280277082a187183fa591b48a"
+url = "https://github.com/biomejs/biome/releases/download/%40biomejs/biome%402.6.10/biome-win32-x64.exe"
+sha256 = "446814a3b7984c30b6dd97691ce5be77656f1971ca682d3d8c367d0ea09a95ff"
 extract = "none"
 fonts = []
 depends = []

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-03T01:47:59.104661700+00:00",
+  "generated_at": "2026-12-04T03:59:38.207977800+00:00",
   "packages": [
     {
       "name": "actionlint",
@@ -126,14 +126,14 @@
     },
     {
       "name": "biome",
-      "version": "2.6.9",
+      "version": "2.6.10",
       "description": "A toolchain for web projects, aimed to provide functionalities to maintain them. Biome offers formatter and linter, usable via CLI and LSP.",
       "homepage": "https://biomejs.dev",
       "license": "Apache-2.0",
       "tags": [],
       "arch": "x64",
-      "url": "https://github.com/biomejs/biome/releases/download/%40biomejs/biome%402.6.9/biome-win32-x64.exe",
-      "sha256": "12ecf4622bd324046a4e2f0f469fb7c79254d77280277082a187183fa591b48a",
+      "url": "https://github.com/biomejs/biome/releases/download/%40biomejs/biome%402.6.10/biome-win32-x64.exe",
+      "sha256": "446814a3b7984c30b6dd97691ce5be77656f1971ca682d3d8c367d0ea09a95ff",
       "extract": "none",
       "strip_components": null,
       "bin": [
@@ -176,14 +176,14 @@
     },
     {
       "name": "buf",
-      "version": "1.75.0",
+      "version": "1.76.0",
       "description": "The best way of working with Protocol Buffers.",
       "homepage": "https://buf.build",
       "license": "Apache-2.0",
       "tags": [],
       "arch": "x64",
-      "url": "https://github.com/bufbuild/buf/releases/download/v1.75.0/buf-Windows-x86_64.zip",
-      "sha256": "3d580339622823a2ea48ec1f0a401b8c5686144ef51f88d19ce17af7c54588fc",
+      "url": "https://github.com/bufbuild/buf/releases/download/v1.76.0/buf-Windows-x86_64.zip",
+      "sha256": "383ed15e8687fc8fded6632923c29472380f075c1812691e86c30743a74cc2f7",
       "extract": "zip",
       "strip_components": 1,
       "bin": [
@@ -271,14 +271,14 @@
     },
     {
       "name": "cargo-deny",
-      "version": "0.22.2",
+      "version": "0.22.3",
       "description": "❌ Cargo plugin for linting your dependencies 🦀",
       "homepage": "http://embark.rs",
       "license": "Apache-2.0",
       "tags": [],
       "arch": "x64",
-      "url": "https://github.com/EmbarkStudios/cargo-deny/releases/download/0.22.2/cargo-deny-0.22.2-x86_64-pc-windows-msvc.tar.gz",
-      "sha256": "da696b3647f5a661d599807cadb13ed120e56fb421ee3ef113082c274194572c",
+      "url": "https://github.com/EmbarkStudios/cargo-deny/releases/download/0.22.3/cargo-deny-0.22.3-x86_64-pc-windows-msvc.tar.gz",
+      "sha256": "244ce1116e926a0c16dec32fffcaac92f6580c14768c8609c3be6861291d724c",
       "extract": "tar.gz",
       "strip_components": 1,
       "bin": [
@@ -294,14 +294,14 @@
     },
     {
       "name": "cloudflared",
-      "version": "2026.11.2",
+      "version": "2026.12.0",
       "description": "Cloudflare Tunnel client",
       "homepage": "https://developers.cloudflare.com/cloudflare-one/networks/connectors/cloudflare-tunnel/",
       "license": "Apache-2.0",
       "tags": [],
       "arch": "x64",
-      "url": "https://github.com/cloudflare/cloudflared/releases/download/2026.11.2/cloudflared-windows-amd64.exe",
-      "sha256": "555b46c85582461d189cac30d14ad05480d612613801be9f110b8ce08c5b2113",
+      "url": "https://github.com/cloudflare/cloudflared/releases/download/2026.12.0/cloudflared-windows-amd64.exe",
+      "sha256": "d0e5ea55d46d0d28e5b55029f5a960b08751594634eb75e43652aeeb0082bcba",
       "extract": "none",
       "strip_components": null,
       "bin": [
@@ -707,14 +707,14 @@
     },
     {
       "name": "gh",
-      "version": "2.106.0",
+      "version": "2.106.1",
       "description": "GitHub’s official command line tool",
       "homepage": "https://cli.github.com",
       "license": "MIT",
       "tags": [],
       "arch": "x64",
-      "url": "https://github.com/cli/cli/releases/download/v2.106.0/gh_2.106.0_windows_amd64.zip",
-      "sha256": "d406f442ca0baa3d3e9c695e9cded1aa48e67dad3294b8947e5ab84f980b4844",
+      "url": "https://github.com/cli/cli/releases/download/v2.106.1/gh_2.106.1_windows_amd64.zip",
+      "sha256": "13a7ffb0aee8d0a172a6749916dd6d7b6b5013d4c3b08ef0533c6be769f61425",
       "extract": "zip",
       "strip_components": null,
       "bin": [
@@ -1314,14 +1314,14 @@
     },
     {
       "name": "mise",
-      "version": "2026.12.1",
+      "version": "2026.12.2",
       "description": "dev tools, env vars, task runner",
       "homepage": "https://mise.jdx.dev",
       "license": "MIT",
       "tags": [],
       "arch": "x64",
-      "url": "https://github.com/jdx/mise/releases/download/v2026.12.1/mise-v2026.12.1-windows-x64.zip",
-      "sha256": "7f1fe5e4d1d0af60111bd954508033c39e6ad2a4364e83d93a26dcf504b40cd5",
+      "url": "https://github.com/jdx/mise/releases/download/v2026.12.2/mise-v2026.12.2-windows-x64.zip",
+      "sha256": "063484e2546b582fa9601f197cffd165b7f9b3899d5efd9601aa4da04221f212",
       "extract": "zip",
       "strip_components": 1,
       "bin": [
@@ -1383,14 +1383,14 @@
     },
     {
       "name": "pnpm",
-      "version": "12.25.1",
+      "version": "12.26.0",
       "description": "Fast, disk space efficient package manager",
       "homepage": "https://pnpm.io",
       "license": "MIT",
       "tags": [],
       "arch": "x64",
-      "url": "https://github.com/pnpm/pnpm/releases/download/v12.25.1/pnpm-win32-x64.zip",
-      "sha256": "729c9e30a2d00c1d8fb36e179e7e90d1d0da885da6ce4df8c22fb393c390d101",
+      "url": "https://github.com/pnpm/pnpm/releases/download/v12.26.0/pnpm-win32-x64.zip",
+      "sha256": "a69c7aad32dd39eef8f1dbb0cc06d81d12e58cd77ba9aae8f2f45ebd8895bd7d",
       "extract": "zip",
       "strip_components": null,
       "bin": [
@@ -1949,7 +1949,7 @@
     },
     {
       "name": "zoxide",
-      "version": "0.10.0",
+      "version": "0.11.0",
       "description": "Smarter cd command that learns your habits",
       "homepage": "https://github.com/ajeetdsouza/zoxide",
       "license": "MIT",
@@ -1959,8 +1959,8 @@
         "shell"
       ],
       "arch": "x64",
-      "url": "https://github.com/ajeetdsouza/zoxide/releases/download/v0.10.0/zoxide-0.10.0-x86_64-pc-windows-msvc.zip",
-      "sha256": "f465ae548f8754c8e7edbc60b45fbf58c92bfe123db83d790252d6810fa5daf1",
+      "url": "https://github.com/ajeetdsouza/zoxide/releases/download/v0.11.0/zoxide-0.11.0-x86_64-pc-windows-msvc.zip",
+      "sha256": "cfc6e70f4daa794502023f90eb810756e678e90c7c98d8b95e55c26daa25c6e8",
       "extract": "zip",
       "strip_components": null,
       "bin": [
