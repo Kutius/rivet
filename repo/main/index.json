@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-04T03:59:38.207977800+00:00",
+  "generated_at": "2026-12-05T11:37:54.799821500+00:00",
   "packages": [
     {
       "name": "actionlint",
@@ -1314,14 +1314,14 @@
     },
     {
       "name": "mise",
-      "version": "2026.12.2",
+      "version": "2026.12.3",
       "description": "dev tools, env vars, task runner",
       "homepage": "https://mise.jdx.dev",
       "license": "MIT",
       "tags": [],
       "arch": "x64",
-      "url": "https://github.com/jdx/mise/releases/download/v2026.12.2/mise-v2026.12.2-windows-x64.zip",
-      "sha256": "063484e2546b582fa9601f197cffd165b7f9b3899d5efd9601aa4da04221f212",
+      "url": "https://github.com/jdx/mise/releases/download/v2026.12.3/mise-v2026.12.3-windows-x64.zip",
+      "sha256": "14195a01066b788a4535d6eb698d2a3ca37fdba155131f865ab9a5d78dab0161",
       "extract": "zip",
       "strip_components": 1,
       "bin": [
@@ -1797,14 +1797,14 @@
     },
     {
       "name": "uv",
-      "version": "0.13.12",
+      "version": "0.13.13",
       "description": "An extremely fast Python package and project manager, written in Rust.",
       "homepage": "https://docs.astral.sh/uv",
       "license": "Apache-2.0",
       "tags": [],
       "arch": "x64",
-      "url": "https://github.com/astral-sh/uv/releases/download/0.13.12/uv-x86_64-pc-windows-msvc.zip",
-      "sha256": "12c4aa5774d2924cbc8b9b7a6b351951f9dfc5d7f11995742ed558434114bd1d",
+      "url": "https://github.com/astral-sh/uv/releases/download/0.13.13/uv-x86_64-pc-windows-msvc.zip",
+      "sha256": "b656d0fee47bfac6d2656743c74131b248aaadcfa7359fa0b0c05b07d8ed576a",
       "extract": "zip",
       "strip_components": null,
       "bin": [
