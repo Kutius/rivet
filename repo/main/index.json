@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-05T11:37:54.799821500+00:00",
+  "generated_at": "2026-12-06T11:32:25.629076900+00:00",
   "packages": [
     {
       "name": "actionlint",
@@ -1291,14 +1291,14 @@
     },
     {
       "name": "miller",
-      "version": "6.23.1",
+      "version": "6.24.0",
       "description": "Miller is like awk, sed, cut, join, and sort for name-indexed data such as CSV, TSV, and tabular JSON",
       "homepage": "https://miller.readthedocs.io",
       "license": "",
       "tags": [],
       "arch": "x64",
-      "url": "https://github.com/johnkerl/miller/releases/download/v6.23.1/miller-6.23.1-windows-amd64.zip",
-      "sha256": "260ce6677d62a4ebd527211b7279d020192cf9365deb33548e3d51c70066cf2d",
+      "url": "https://github.com/johnkerl/miller/releases/download/v6.24.0/miller-6.24.0-windows-amd64.zip",
+      "sha256": "c3f4bfc178b0263dc4cdb4d7da1cf605a16e0ee29b4b0efbce4f459101e5d189",
       "extract": "zip",
       "strip_components": 1,
       "bin": [
@@ -1314,14 +1314,14 @@
     },
     {
       "name": "mise",
-      "version": "2026.12.3",
+      "version": "2026.12.4",
       "description": "dev tools, env vars, task runner",
       "homepage": "https://mise.jdx.dev",
       "license": "MIT",
       "tags": [],
       "arch": "x64",
-      "url": "https://github.com/jdx/mise/releases/download/v2026.12.3/mise-v2026.12.3-windows-x64.zip",
-      "sha256": "14195a01066b788a4535d6eb698d2a3ca37fdba155131f865ab9a5d78dab0161",
+      "url": "https://github.com/jdx/mise/releases/download/v2026.12.4/mise-v2026.12.4-windows-x64.zip",
+      "sha256": "6ce377fa6911f8369aad85015938fd3e046be5c420f72865c41507517aba2ca5",
       "extract": "zip",
       "strip_components": 1,
       "bin": [
