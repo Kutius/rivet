@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-06T11:32:25.629076900+00:00",
+  "generated_at": "2026-12-07T12:51:34.408470900+00:00",
   "packages": [
     {
       "name": "actionlint",
@@ -53,14 +53,14 @@
     },
     {
       "name": "air",
-      "version": "1.67.4",
+      "version": "1.67.5",
       "description": "☁️ Live reload for Go apps",
       "homepage": "https://github.com/air-verse/air",
       "license": "GPL-3.0",
       "tags": [],
       "arch": "x64",
-      "url": "https://github.com/air-verse/air/releases/download/v1.67.4/air_1.67.4_windows_amd64.exe",
-      "sha256": "b7f986b24fae6fa2941b37d63f7f7e82f7716033fd739f8f3e7c272e0903e9d5",
+      "url": "https://github.com/air-verse/air/releases/download/v1.67.5/air_1.67.5_windows_amd64.exe",
+      "sha256": "331153943f54e890be243cc40c86feb1309412dc5bafc1c28fc2f7d3f1802030",
       "extract": "none",
       "strip_components": null,
       "bin": [
@@ -483,14 +483,14 @@
     },
     {
       "name": "dprint",
-      "version": "0.66.1",
+      "version": "0.66.2",
       "description": "Pluggable and configurable code formatting platform that unifies all your formatters.",
       "homepage": "https://dprint.dev",
       "license": "MIT",
       "tags": [],
       "arch": "x64",
-      "url": "https://github.com/dprint/dprint/releases/download/0.66.1/dprint-x86_64-pc-windows-msvc.zip",
-      "sha256": "366bfe1bf8f85c75ca91c5cb20e13394e0b4be8cbb87999258b3aa49f0ce7545",
+      "url": "https://github.com/dprint/dprint/releases/download/0.66.2/dprint-x86_64-pc-windows-msvc.zip",
+      "sha256": "0af2c2f3abd140902a2c901377d1316956f94e59d4ba5f080e6209626aa05ba5",
       "extract": "zip",
       "strip_components": null,
       "bin": [
@@ -1145,14 +1145,14 @@
     },
     {
       "name": "k9s",
-      "version": "0.51.0",
+      "version": "0.60.0",
       "description": "🐶 Kubernetes CLI To Manage Your Clusters In Style!",
       "homepage": "https://k9scli.io",
       "license": "Apache-2.0",
       "tags": [],
       "arch": "x64",
-      "url": "https://github.com/derailed/k9s/releases/download/v0.51.0/k9s_Windows_amd64.zip",
-      "sha256": "bba299f1877913979831543a008f2e104995d2ea4ac8f23d7f49c0444857d973",
+      "url": "https://github.com/derailed/k9s/releases/download/v0.60.0/k9s_Windows_amd64.zip",
+      "sha256": "054cf1ccfb98971d7518ebe35006b1f61cf3e08cab16a7f82ee69d2cff01e226",
       "extract": "zip",
       "strip_components": null,
       "bin": [
@@ -1314,14 +1314,14 @@
     },
     {
       "name": "mise",
-      "version": "2026.12.4",
+      "version": "2026.12.5",
       "description": "dev tools, env vars, task runner",
       "homepage": "https://mise.jdx.dev",
       "license": "MIT",
       "tags": [],
       "arch": "x64",
-      "url": "https://github.com/jdx/mise/releases/download/v2026.12.4/mise-v2026.12.4-windows-x64.zip",
-      "sha256": "6ce377fa6911f8369aad85015938fd3e046be5c420f72865c41507517aba2ca5",
+      "url": "https://github.com/jdx/mise/releases/download/v2026.12.5/mise-v2026.12.5-windows-x64.zip",
+      "sha256": "57e7f70bab97a67afd7dd599283eff5782b52f7934e6c4d5912621d955b63d6e",
       "extract": "zip",
       "strip_components": 1,
       "bin": [
@@ -1651,7 +1651,7 @@
     },
     {
       "name": "starship",
-      "version": "1.27.0",
+      "version": "1.28.0",
       "description": "☄🌌️  The minimal, blazing-fast, and infinitely customizable prompt for any shell!",
       "homepage": "https://starship.rs",
       "license": "ISC",
@@ -1661,8 +1661,8 @@
         "cli"
       ],
       "arch": "x64",
-      "url": "https://github.com/starship/starship/releases/download/v1.27.0/starship-x86_64-pc-windows-msvc.zip",
-      "sha256": "7764f861805376af2812dd78c84fadc16b714cf3f346baed9b597bfda8484403",
+      "url": "https://github.com/starship/starship/releases/download/v1.28.0/starship-x86_64-pc-windows-msvc.zip",
+      "sha256": "072c2829e53d009b32bfa11a176900c2e7ee8348245bcc5b48e4f283519be227",
       "extract": "zip",
       "strip_components": null,
       "bin": [
