@@ -1,13 +1,14 @@
 name = "dasel"
-version = "3.11.2"
+version = "3.12.0"
 description = "Unified querying, transformation, and modification of JSON, TOML, YAML, XML, INI, HCL, KDL and CSV."
 homepage = "https://daseldocs.tomwright.me"
 license = "MIT"
 tags = []
 arch = "x64"
-url = "https://github.com/TomWright/dasel/releases/download/v3.11.2/dasel_windows_amd64.exe"
-sha256 = "7f37a5aba88c702884edca3bcf2ad0a67b3f2533cbfbf1f6bc414e25e2fe1d24"
+url = "https://github.com/TomWright/dasel/releases/download/v3.12.0/dasel_windows_amd64.exe"
+sha256 = "1baf2ce31c3373c7ebbfd51c8a5cbc117d4a16c92f0ec4b2e1385afe1d9558e4"
 extract = "none"
+fonts = []
 depends = []
 persist = []
 

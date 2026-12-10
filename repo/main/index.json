@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-09T16:03:50.051719400+00:00",
+  "generated_at": "2026-12-10T17:51:29.735772+00:00",
   "packages": [
     {
       "name": "actionlint",
@@ -317,14 +317,14 @@
     },
     {
       "name": "dasel",
-      "version": "3.11.2",
+      "version": "3.12.0",
       "description": "Unified querying, transformation, and modification of JSON, TOML, YAML, XML, INI, HCL, KDL and CSV.",
       "homepage": "https://daseldocs.tomwright.me",
       "license": "MIT",
       "tags": [],
       "arch": "x64",
-      "url": "https://github.com/TomWright/dasel/releases/download/v3.11.2/dasel_windows_amd64.exe",
-      "sha256": "7f37a5aba88c702884edca3bcf2ad0a67b3f2533cbfbf1f6bc414e25e2fe1d24",
+      "url": "https://github.com/TomWright/dasel/releases/download/v3.12.0/dasel_windows_amd64.exe",
+      "sha256": "1baf2ce31c3373c7ebbfd51c8a5cbc117d4a16c92f0ec4b2e1385afe1d9558e4",
       "extract": "none",
       "strip_components": null,
       "bin": [
@@ -1433,14 +1433,14 @@
     },
     {
       "name": "rclone",
-      "version": "1.76.0",
+      "version": "1.76.1",
       "description": "\"rsync for cloud storage\" - Google Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Wasabi, Google Cloud Storage, Azure Blob, Azure Files, Yandex Files",
       "homepage": "https://rclone.org",
       "license": "MIT",
       "tags": [],
       "arch": "x64",
-      "url": "https://github.com/rclone/rclone/releases/download/v1.76.0/rclone-v1.76.0-windows-amd64.zip",
-      "sha256": "8b4fd2737ade4e70c057ef4a49deb7cffe94b0fb9d7587c189d149823f21a1dc",
+      "url": "https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-windows-amd64.zip",
+      "sha256": "dd427474e0cdb8bf1461c742340c893f153ec7bede92e5c1c80659248ec1dfa8",
       "extract": "zip",
       "strip_components": 1,
       "bin": [
@@ -1506,14 +1506,14 @@
     },
     {
       "name": "ruff",
-      "version": "0.17.6",
+      "version": "0.17.7",
       "description": "An extremely fast Python linter and code formatter, written in Rust.",
       "homepage": "https://docs.astral.sh/ruff",
       "license": "MIT",
       "tags": [],
       "arch": "x64",
-      "url": "https://github.com/astral-sh/ruff/releases/download/0.17.6/ruff-x86_64-pc-windows-msvc.zip",
-      "sha256": "00c5d5793d308e8575b16b7303527110dd49bd02d46db0a8668b0eefdca14c2e",
+      "url": "https://github.com/astral-sh/ruff/releases/download/0.17.7/ruff-x86_64-pc-windows-msvc.zip",
+      "sha256": "e19951c2aaa3df1a94259d2f56e02e3e7eeffa4d275c094b559d1adf9dd0d7a1",
       "extract": "zip",
       "strip_components": null,
       "bin": [
@@ -1797,14 +1797,14 @@
     },
     {
       "name": "uv",
-      "version": "0.13.13",
+      "version": "0.13.14",
       "description": "An extremely fast Python package and project manager, written in Rust.",
       "homepage": "https://docs.astral.sh/uv",
       "license": "Apache-2.0",
       "tags": [],
       "arch": "x64",
-      "url": "https://github.com/astral-sh/uv/releases/download/0.13.13/uv-x86_64-pc-windows-msvc.zip",
-      "sha256": "b656d0fee47bfac6d2656743c74131b248aaadcfa7359fa0b0c05b07d8ed576a",
+      "url": "https://github.com/astral-sh/uv/releases/download/0.13.14/uv-x86_64-pc-windows-msvc.zip",
+      "sha256": "6590eab7ee7abf178b34ac8213e3b9ecff61c79c04a4f84cc381481cd0269113",
       "extract": "zip",
       "strip_components": null,
       "bin": [
