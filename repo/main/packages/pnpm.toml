@@ -1,12 +1,12 @@
 name = "pnpm"
-version = "12.28.0"
+version = "12.29.0"
 description = "Fast, disk space efficient package manager"
 homepage = "https://pnpm.io"
 license = "MIT"
 tags = []
 arch = "x64"
-url = "https://github.com/pnpm/pnpm/releases/download/v12.28.0/pnpm-win32-x64.zip"
-sha256 = "5082ff8539cf12b5a47e860c70e474659c9947c0ef73a57dcc8f4dd1ea85c61a"
+url = "https://github.com/pnpm/pnpm/releases/download/v12.29.0/pnpm-win32-x64.zip"
+sha256 = "0b8b9573e705d006127853a4cc4f8214d549e112600ad07d0ac2041e2a197adb"
 extract = "zip"
 fonts = []
 depends = []

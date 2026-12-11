@@ -1,12 +1,12 @@
 name = "gh"
-version = "2.106.1"
+version = "2.107.0"
 description = "GitHub’s official command line tool"
 homepage = "https://cli.github.com"
 license = "MIT"
 tags = []
 arch = "x64"
-url = "https://github.com/cli/cli/releases/download/v2.106.1/gh_2.106.1_windows_amd64.zip"
-sha256 = "13a7ffb0aee8d0a172a6749916dd6d7b6b5013d4c3b08ef0533c6be769f61425"
+url = "https://github.com/cli/cli/releases/download/v2.107.0/gh_2.107.0_windows_amd64.zip"
+sha256 = "c3614688f33174151507c695fecdcf6cb66455106a6c6bcd765d6b1ef71c2135"
 extract = "zip"
 fonts = []
 depends = []
