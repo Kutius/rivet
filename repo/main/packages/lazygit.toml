@@ -1,12 +1,12 @@
 name = "lazygit"
-version = "0.67.0"
+version = "0.68.0"
 description = "simple terminal UI for git commands"
 homepage = "https://github.com/jesseduffield/lazygit"
 license = "MIT"
 tags = []
 arch = "x64"
-url = "https://github.com/jesseduffield/lazygit/releases/download/v0.67.0/lazygit_0.67.0_windows_x86_64.zip"
-sha256 = "beda3b6aa59d78224264d2b98748c231bb34b66525e5553b66af7c854a64a24e"
+url = "https://github.com/jesseduffield/lazygit/releases/download/v0.68.0/lazygit_0.68.0_windows_x86_64.zip"
+sha256 = "b8268b59245b7c78267137000194ff23c9072c9d7797689b82f8c7f67e1687b8"
 extract = "zip"
 fonts = []
 depends = []

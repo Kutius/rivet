@@ -1,12 +1,12 @@
 name = "cargo-binstall"
-version = "1.29.0"
+version = "1.30.0"
 description = "Binary installation for rust projects"
 homepage = "https://github.com/cargo-bins/cargo-binstall"
 license = "GPL-3.0"
 tags = []
 arch = "x64"
-url = "https://github.com/cargo-bins/cargo-binstall/releases/download/v1.29.0/cargo-binstall-x86_64-pc-windows-msvc.zip"
-sha256 = "31ac80fa69a258bf7b763693af63273f2b5beb8b836427649f75b5d4a6b30a95"
+url = "https://github.com/cargo-bins/cargo-binstall/releases/download/v1.30.0/cargo-binstall-x86_64-pc-windows-msvc.zip"
+sha256 = "3e70541bcd136ad02c9391e87d385c475ada606940e86c49761ec00c6e7cfe4b"
 extract = "zip"
 fonts = []
 depends = []

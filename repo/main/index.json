@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-11T19:08:32.268329500+00:00",
+  "generated_at": "2026-12-12T17:50:59.780777400+00:00",
   "packages": [
     {
       "name": "actionlint",
@@ -126,14 +126,14 @@
     },
     {
       "name": "biome",
-      "version": "2.6.10",
+      "version": "2.6.11",
       "description": "A toolchain for web projects, aimed to provide functionalities to maintain them. Biome offers formatter and linter, usable via CLI and LSP.",
       "homepage": "https://biomejs.dev",
       "license": "Apache-2.0",
       "tags": [],
       "arch": "x64",
-      "url": "https://github.com/biomejs/biome/releases/download/%40biomejs/biome%402.6.10/biome-win32-x64.exe",
-      "sha256": "446814a3b7984c30b6dd97691ce5be77656f1971ca682d3d8c367d0ea09a95ff",
+      "url": "https://github.com/biomejs/biome/releases/download/%40biomejs/biome%402.6.11/biome-win32-x64.exe",
+      "sha256": "e9d5bfdb7fbcad553b1b3633b2001c6bba7d0c231c59618aaca8e749d3b7eb07",
       "extract": "none",
       "strip_components": null,
       "bin": [
@@ -248,14 +248,14 @@
     },
     {
       "name": "cargo-binstall",
-      "version": "1.29.0",
+      "version": "1.30.0",
       "description": "Binary installation for rust projects",
       "homepage": "https://github.com/cargo-bins/cargo-binstall",
       "license": "GPL-3.0",
       "tags": [],
       "arch": "x64",
-      "url": "https://github.com/cargo-bins/cargo-binstall/releases/download/v1.29.0/cargo-binstall-x86_64-pc-windows-msvc.zip",
-      "sha256": "31ac80fa69a258bf7b763693af63273f2b5beb8b836427649f75b5d4a6b30a95",
+      "url": "https://github.com/cargo-bins/cargo-binstall/releases/download/v1.30.0/cargo-binstall-x86_64-pc-windows-msvc.zip",
+      "sha256": "3e70541bcd136ad02c9391e87d385c475ada606940e86c49761ec00c6e7cfe4b",
       "extract": "zip",
       "strip_components": null,
       "bin": [
@@ -317,14 +317,14 @@
     },
     {
       "name": "dasel",
-      "version": "3.12.0",
+      "version": "3.12.1",
       "description": "Unified querying, transformation, and modification of JSON, TOML, YAML, XML, INI, HCL, KDL and CSV.",
       "homepage": "https://daseldocs.tomwright.me",
       "license": "MIT",
       "tags": [],
       "arch": "x64",
-      "url": "https://github.com/TomWright/dasel/releases/download/v3.12.0/dasel_windows_amd64.exe",
-      "sha256": "1baf2ce31c3373c7ebbfd51c8a5cbc117d4a16c92f0ec4b2e1385afe1d9558e4",
+      "url": "https://github.com/TomWright/dasel/releases/download/v3.12.1/dasel_windows_amd64.exe",
+      "sha256": "29d73c87bec630fe3188309f043e022d3a1dcb5e282609a1f5727b57f36f2c5a",
       "extract": "none",
       "strip_components": null,
       "bin": [
@@ -1195,14 +1195,14 @@
     },
     {
       "name": "lazygit",
-      "version": "0.67.0",
+      "version": "0.68.0",
       "description": "simple terminal UI for git commands",
       "homepage": "https://github.com/jesseduffield/lazygit",
       "license": "MIT",
       "tags": [],
       "arch": "x64",
-      "url": "https://github.com/jesseduffield/lazygit/releases/download/v0.67.0/lazygit_0.67.0_windows_x86_64.zip",
-      "sha256": "beda3b6aa59d78224264d2b98748c231bb34b66525e5553b66af7c854a64a24e",
+      "url": "https://github.com/jesseduffield/lazygit/releases/download/v0.68.0/lazygit_0.68.0_windows_x86_64.zip",
+      "sha256": "b8268b59245b7c78267137000194ff23c9072c9d7797689b82f8c7f67e1687b8",
       "extract": "zip",
       "strip_components": null,
       "bin": [
@@ -1314,14 +1314,14 @@
     },
     {
       "name": "mise",
-      "version": "2026.12.6",
+      "version": "2026.12.7",
       "description": "dev tools, env vars, task runner",
       "homepage": "https://mise.jdx.dev",
       "license": "MIT",
       "tags": [],
       "arch": "x64",
-      "url": "https://github.com/jdx/mise/releases/download/v2026.12.6/mise-v2026.12.6-windows-x64.zip",
-      "sha256": "fb7f1e496c64343c94170e21a21a2d8ec944df98930c3b608d043ed4281a85b2",
+      "url": "https://github.com/jdx/mise/releases/download/v2026.12.7/mise-v2026.12.7-windows-x64.zip",
+      "sha256": "185f582ebe114b87ddf1e443c14ba24882bbf4c917dfd2358d84101f78cb46f6",
       "extract": "zip",
       "strip_components": 1,
       "bin": [
@@ -1797,14 +1797,14 @@
     },
     {
       "name": "uv",
-      "version": "0.13.14",
+      "version": "0.13.15",
       "description": "An extremely fast Python package and project manager, written in Rust.",
       "homepage": "https://docs.astral.sh/uv",
       "license": "Apache-2.0",
       "tags": [],
       "arch": "x64",
-      "url": "https://github.com/astral-sh/uv/releases/download/0.13.14/uv-x86_64-pc-windows-msvc.zip",
-      "sha256": "6590eab7ee7abf178b34ac8213e3b9ecff61c79c04a4f84cc381481cd0269113",
+      "url": "https://github.com/astral-sh/uv/releases/download/0.13.15/uv-x86_64-pc-windows-msvc.zip",
+      "sha256": "acd56d3aa1f34368c52f7f5d3230abdf3e17f43247c396c0096821f5219b5c6c",
       "extract": "zip",
       "strip_components": null,
       "bin": [
@@ -1820,7 +1820,7 @@
     },
     {
       "name": "watchexec",
-      "version": "2.8.0",
+      "version": "2.9.1",
       "description": "Executes commands in response to file modifications",
       "homepage": "https://watchexec.github.io",
       "license": "Apache-2.0",
@@ -1830,8 +1830,8 @@
         "cli"
       ],
       "arch": "x64",
-      "url": "https://github.com/watchexec/watchexec/releases/download/v2.8.0/watchexec-2.8.0-x86_64-pc-windows-msvc.zip",
-      "sha256": "0c872fc18c8e801f21614c6daf2504a5826d5c705bb67f7a583d879f5410d9ea",
+      "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-x86_64-pc-windows-msvc.zip",
+      "sha256": "859e5fc095ee7d1aa7d0880576d63d91396b665aac570f1a9658cb401b44eb22",
       "extract": "zip",
       "strip_components": 1,
       "bin": [
