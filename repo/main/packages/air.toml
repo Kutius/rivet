@@ -1,12 +1,12 @@
 name = "air"
-version = "1.67.5"
+version = "1.67.6"
 description = "☁️ Live reload for Go apps"
 homepage = "https://github.com/air-verse/air"
 license = "GPL-3.0"
 tags = []
 arch = "x64"
-url = "https://github.com/air-verse/air/releases/download/v1.67.5/air_1.67.5_windows_amd64.exe"
-sha256 = "331153943f54e890be243cc40c86feb1309412dc5bafc1c28fc2f7d3f1802030"
+url = "https://github.com/air-verse/air/releases/download/v1.67.6/air_1.67.6_windows_amd64.exe"
+sha256 = "143d1cd53174ad76fbf73d9010924c5ab250d8944bf94ff83b81d1ef93a3121d"
 extract = "none"
 fonts = []
 depends = []

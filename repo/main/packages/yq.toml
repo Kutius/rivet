@@ -1,5 +1,5 @@
 name = "yq"
-version = "4.54.3"
+version = "4.55.1"
 description = "Command-line YAML, JSON, and XML processor"
 homepage = "https://github.com/mikefarah/yq"
 license = "MIT"
@@ -11,8 +11,8 @@ tags = [
 ]
 arch = "x64"
 asset = "yq_windows_amd64.exe"
-url = "https://github.com/mikefarah/yq/releases/download/v4.54.3/yq_windows_amd64.exe"
-sha256 = "066ea0a09a282e47588ec1e1867280ff5ede458f7183617a2d99012e4e34f18a"
+url = "https://github.com/mikefarah/yq/releases/download/v4.55.1/yq_windows_amd64.exe"
+sha256 = "a9d709afb70d6ac5dc1a4e710560158c856b62041ca2759aa7fdb2b1f8929878"
 extract = "none"
 fonts = []
 depends = []

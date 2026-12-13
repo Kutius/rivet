@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-12T17:50:59.780777400+00:00",
+  "generated_at": "2026-12-13T17:10:17.227023+00:00",
   "packages": [
     {
       "name": "actionlint",
@@ -53,14 +53,14 @@
     },
     {
       "name": "air",
-      "version": "1.67.5",
+      "version": "1.67.6",
       "description": "☁️ Live reload for Go apps",
       "homepage": "https://github.com/air-verse/air",
       "license": "GPL-3.0",
       "tags": [],
       "arch": "x64",
-      "url": "https://github.com/air-verse/air/releases/download/v1.67.5/air_1.67.5_windows_amd64.exe",
-      "sha256": "331153943f54e890be243cc40c86feb1309412dc5bafc1c28fc2f7d3f1802030",
+      "url": "https://github.com/air-verse/air/releases/download/v1.67.6/air_1.67.6_windows_amd64.exe",
+      "sha256": "143d1cd53174ad76fbf73d9010924c5ab250d8944bf94ff83b81d1ef93a3121d",
       "extract": "none",
       "strip_components": null,
       "bin": [
@@ -76,14 +76,14 @@
     },
     {
       "name": "ast-grep",
-      "version": "0.51.3",
+      "version": "0.51.4",
       "description": "⚡A CLI tool for code structural search, lint and rewriting. Written in Rust",
       "homepage": "https://ast-grep.github.io/",
       "license": "MIT",
       "tags": [],
       "arch": "x64",
-      "url": "https://github.com/ast-grep/ast-grep/releases/download/0.51.3/app-x86_64-pc-windows-msvc.zip",
-      "sha256": "1f27ff60ee033bdfe5d7ea781a869e410b2d882d6c84a6afea8280fc4bbf0716",
+      "url": "https://github.com/ast-grep/ast-grep/releases/download/0.51.4/app-x86_64-pc-windows-msvc.zip",
+      "sha256": "815abb95d923b4468dc5cae419b8e5af337de2622711cff51545539294114295",
       "extract": "zip",
       "strip_components": null,
       "bin": [
@@ -483,14 +483,14 @@
     },
     {
       "name": "dprint",
-      "version": "0.66.3",
+      "version": "0.67.1",
       "description": "Pluggable and configurable code formatting platform that unifies all your formatters.",
       "homepage": "https://dprint.dev",
       "license": "MIT",
       "tags": [],
       "arch": "x64",
-      "url": "https://github.com/dprint/dprint/releases/download/0.66.3/dprint-x86_64-pc-windows-msvc.zip",
-      "sha256": "34001aea3d812540374353547ff039a4a83ee9f75d1c5f022a57c632dea215e0",
+      "url": "https://github.com/dprint/dprint/releases/download/0.67.1/dprint-x86_64-pc-windows-msvc.zip",
+      "sha256": "4445c286bcd014c72f2798f0a2390063caa6fbb78f49d7e54fa74b8c6f296073",
       "extract": "zip",
       "strip_components": null,
       "bin": [
@@ -1897,7 +1897,7 @@
     },
     {
       "name": "yq",
-      "version": "4.54.3",
+      "version": "4.55.1",
       "description": "Command-line YAML, JSON, and XML processor",
       "homepage": "https://github.com/mikefarah/yq",
       "license": "MIT",
@@ -1909,8 +1909,8 @@
       ],
       "arch": "x64",
       "asset": "yq_windows_amd64.exe",
-      "url": "https://github.com/mikefarah/yq/releases/download/v4.54.3/yq_windows_amd64.exe",
-      "sha256": "066ea0a09a282e47588ec1e1867280ff5ede458f7183617a2d99012e4e34f18a",
+      "url": "https://github.com/mikefarah/yq/releases/download/v4.55.1/yq_windows_amd64.exe",
+      "sha256": "a9d709afb70d6ac5dc1a4e710560158c856b62041ca2759aa7fdb2b1f8929878",
       "extract": "none",
       "strip_components": null,
       "bin": [
@@ -1926,14 +1926,14 @@
     },
     {
       "name": "yt-dlp",
-      "version": "2026.11.23",
+      "version": "2026.12.12",
       "description": "A feature-rich command-line audio/video downloader",
       "homepage": "https://discord.gg/H5MNcFW63r",
       "license": "Unlicense",
       "tags": [],
       "arch": "x64",
-      "url": "https://github.com/yt-dlp/yt-dlp/releases/download/2026.11.23/yt-dlp.exe",
-      "sha256": "622ed48023cac1daa52a3bf3a6ac38f03514de214b5f0fa069389fd0f6d17e5c",
+      "url": "https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.12/yt-dlp.exe",
+      "sha256": "4ecf269cf8d492df9a1e5c8b52658a2b531bb18cb7739045229707fa3d8c76b6",
       "extract": "none",
       "strip_components": null,
       "bin": [
