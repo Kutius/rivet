@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-14T18:44:23.273471900+00:00",
+  "generated_at": "2026-12-15T22:46:40.057370200+00:00",
   "packages": [
     {
       "name": "actionlint",
@@ -53,14 +53,14 @@
     },
     {
       "name": "air",
-      "version": "1.67.6",
+      "version": "1.67.7",
       "description": "☁️ Live reload for Go apps",
       "homepage": "https://github.com/air-verse/air",
       "license": "GPL-3.0",
       "tags": [],
       "arch": "x64",
-      "url": "https://github.com/air-verse/air/releases/download/v1.67.6/air_1.67.6_windows_amd64.exe",
-      "sha256": "143d1cd53174ad76fbf73d9010924c5ab250d8944bf94ff83b81d1ef93a3121d",
+      "url": "https://github.com/air-verse/air/releases/download/v1.67.7/air_1.67.7_windows_amd64.exe",
+      "sha256": "3e75985300ef4698be9ec3835f37b337cf37fc997f0c8f1d4d5619935d1919bc",
       "extract": "none",
       "strip_components": null,
       "bin": [
@@ -848,14 +848,14 @@
     },
     {
       "name": "gojq",
-      "version": "0.12.20",
+      "version": "0.12.21",
       "description": "Pure Go implementation of jq",
       "homepage": "https://github.com/itchyny/gojq",
       "license": "MIT",
       "tags": [],
       "arch": "x64",
-      "url": "https://github.com/itchyny/gojq/releases/download/v0.12.20/gojq_v0.12.20_windows_amd64.zip",
-      "sha256": "fa418a4a97422d10e4f65f093ea4c35eab239f9c0957810d4f4fc1c4253fbf7c",
+      "url": "https://github.com/itchyny/gojq/releases/download/v0.12.21/gojq_v0.12.21_windows_amd64.zip",
+      "sha256": "14526e40c8f35bef513b314c5c48caef855dd968ca835c768e1bbdfb21d7a305",
       "extract": "zip",
       "strip_components": 1,
       "bin": [
@@ -1314,14 +1314,14 @@
     },
     {
       "name": "mise",
-      "version": "2026.12.8",
+      "version": "2026.12.9",
       "description": "dev tools, env vars, task runner",
       "homepage": "https://mise.jdx.dev",
       "license": "MIT",
       "tags": [],
       "arch": "x64",
-      "url": "https://github.com/jdx/mise/releases/download/v2026.12.8/mise-v2026.12.8-windows-x64.zip",
-      "sha256": "6775c66b8e07314433dc4bf85850d042a6cd8177c9062a5952d319b748f9f823",
+      "url": "https://github.com/jdx/mise/releases/download/v2026.12.9/mise-v2026.12.9-windows-x64.zip",
+      "sha256": "5d4c9f31c490fbee0cd7490927d3da95005c2783969faf6b55321c0c636340a6",
       "extract": "zip",
       "strip_components": 1,
       "bin": [
