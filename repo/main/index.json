@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-16T14:01:47.416813600+00:00",
+  "generated_at": "2026-12-17T09:24:06.556536+00:00",
   "packages": [
     {
       "name": "actionlint",
@@ -294,14 +294,14 @@
     },
     {
       "name": "cloudflared",
-      "version": "2026.12.0",
+      "version": "2026.12.1",
       "description": "Cloudflare Tunnel client",
       "homepage": "https://developers.cloudflare.com/cloudflare-one/networks/connectors/cloudflare-tunnel/",
       "license": "Apache-2.0",
       "tags": [],
       "arch": "x64",
-      "url": "https://github.com/cloudflare/cloudflared/releases/download/2026.12.0/cloudflared-windows-amd64.exe",
-      "sha256": "d0e5ea55d46d0d28e5b55029f5a960b08751594634eb75e43652aeeb0082bcba",
+      "url": "https://github.com/cloudflare/cloudflared/releases/download/2026.12.1/cloudflared-windows-amd64.exe",
+      "sha256": "a2d069c637a199e208a83fc38247ae7cccd128d90d2335ed74f31224cb83db3b",
       "extract": "none",
       "strip_components": null,
       "bin": [
@@ -363,7 +363,7 @@
     },
     {
       "name": "delta",
-      "version": "0.23.0",
+      "version": "0.24.0",
       "description": "Syntax-highlighting pager for git, diff, and grep output",
       "homepage": "https://github.com/dandavison/delta",
       "license": "MIT",
@@ -373,8 +373,8 @@
         "pager"
       ],
       "arch": "x64",
-      "url": "https://github.com/dandavison/delta/releases/download/0.23.0/delta-0.23.0-x86_64-pc-windows-msvc.zip",
-      "sha256": "8dafc839dec532f0c6aab7cbbdb346d61f86774f27a910e0d3ecc1e36a5c2423",
+      "url": "https://github.com/dandavison/delta/releases/download/0.24.0/delta-0.24.0-x86_64-pc-windows-msvc.zip",
+      "sha256": "d3eabed6232111769fc1fbe344ff09fd676b350d7ca93ebe876123590dc83b73",
       "extract": "zip",
       "strip_components": 1,
       "bin": [
@@ -707,14 +707,14 @@
     },
     {
       "name": "gh",
-      "version": "2.107.0",
+      "version": "2.108.0",
       "description": "GitHub’s official command line tool",
       "homepage": "https://cli.github.com",
       "license": "MIT",
       "tags": [],
       "arch": "x64",
-      "url": "https://github.com/cli/cli/releases/download/v2.107.0/gh_2.107.0_windows_amd64.zip",
-      "sha256": "c3614688f33174151507c695fecdcf6cb66455106a6c6bcd765d6b1ef71c2135",
+      "url": "https://github.com/cli/cli/releases/download/v2.108.0/gh_2.108.0_windows_amd64.zip",
+      "sha256": "fbf16c540c4c167fd0b55da15e52cd62ee47a36bdb54e3092583699eff301ef7",
       "extract": "zip",
       "strip_components": null,
       "bin": [
@@ -1360,14 +1360,14 @@
     },
     {
       "name": "pandoc",
-      "version": "3.14.0",
+      "version": "3.15.0",
       "description": "Universal markup converter",
       "homepage": "https://pandoc.org",
       "license": "GPL-2.0",
       "tags": [],
       "arch": "x64",
-      "url": "https://github.com/jgm/pandoc/releases/download/3.14/pandoc-3.14-windows-x86_64.zip",
-      "sha256": "0144b96e8c7b023fd382ec5ef5bdc475e873f1019d6fa72502492df2c9a94a3b",
+      "url": "https://github.com/jgm/pandoc/releases/download/3.15/pandoc-3.15-windows-x86_64.zip",
+      "sha256": "e2a4ef90759932b574f4e4afcf624b7f8b9b14cbba8744e86266a9096d351247",
       "extract": "zip",
       "strip_components": 1,
       "bin": [
@@ -1797,14 +1797,14 @@
     },
     {
       "name": "uv",
-      "version": "0.13.16",
+      "version": "0.13.17",
       "description": "An extremely fast Python package and project manager, written in Rust.",
       "homepage": "https://docs.astral.sh/uv",
       "license": "Apache-2.0",
       "tags": [],
       "arch": "x64",
-      "url": "https://github.com/astral-sh/uv/releases/download/0.13.16/uv-x86_64-pc-windows-msvc.zip",
-      "sha256": "340717c4fb84fe07e4ffe8fa44c2108626992f7a0c8607dfe780ff7cb915c351",
+      "url": "https://github.com/astral-sh/uv/releases/download/0.13.17/uv-x86_64-pc-windows-msvc.zip",
+      "sha256": "36f0b1614657755db8782842a627bc56f293a6275cfc5d14fa2d62b215646a55",
       "extract": "zip",
       "strip_components": null,
       "bin": [
