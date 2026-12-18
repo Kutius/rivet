@@ -1,12 +1,12 @@
 name = "mise"
-version = "2026.12.10"
+version = "2026.12.11"
 description = "dev tools, env vars, task runner"
 homepage = "https://mise.jdx.dev"
 license = "MIT"
 tags = []
 arch = "x64"
-url = "https://github.com/jdx/mise/releases/download/v2026.12.10/mise-v2026.12.10-windows-x64.zip"
-sha256 = "90b88ee8a472536d1c13b41060e951d966923f3cc11490c5a5fa49326aa62e00"
+url = "https://github.com/jdx/mise/releases/download/v2026.12.11/mise-v2026.12.11-windows-x64.zip"
+sha256 = "9918483f0ce7245391caee30dd227b8c54cb598799119987869adf1562d7a09b"
 extract = "zip"
 strip_components = 1
 fonts = []

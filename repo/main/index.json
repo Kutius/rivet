@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-17T09:24:06.556536+00:00",
+  "generated_at": "2026-12-18T09:16:37.460251400+00:00",
   "packages": [
     {
       "name": "actionlint",
@@ -53,14 +53,14 @@
     },
     {
       "name": "air",
-      "version": "1.67.7",
+      "version": "1.68.0",
       "description": "☁️ Live reload for Go apps",
       "homepage": "https://github.com/air-verse/air",
       "license": "GPL-3.0",
       "tags": [],
       "arch": "x64",
-      "url": "https://github.com/air-verse/air/releases/download/v1.67.7/air_1.67.7_windows_amd64.exe",
-      "sha256": "3e75985300ef4698be9ec3835f37b337cf37fc997f0c8f1d4d5619935d1919bc",
+      "url": "https://github.com/air-verse/air/releases/download/v1.68.0/air_1.68.0_windows_amd64.exe",
+      "sha256": "1f06a79305689a8726e5197931f8f63a2ac6629f81da8a0f299ed240f1bbcd5e",
       "extract": "none",
       "strip_components": null,
       "bin": [
@@ -294,14 +294,14 @@
     },
     {
       "name": "cloudflared",
-      "version": "2026.12.1",
+      "version": "2026.12.2",
       "description": "Cloudflare Tunnel client",
       "homepage": "https://developers.cloudflare.com/cloudflare-one/networks/connectors/cloudflare-tunnel/",
       "license": "Apache-2.0",
       "tags": [],
       "arch": "x64",
-      "url": "https://github.com/cloudflare/cloudflared/releases/download/2026.12.1/cloudflared-windows-amd64.exe",
-      "sha256": "a2d069c637a199e208a83fc38247ae7cccd128d90d2335ed74f31224cb83db3b",
+      "url": "https://github.com/cloudflare/cloudflared/releases/download/2026.12.2/cloudflared-windows-amd64.exe",
+      "sha256": "6957105acaf646bd45a85f651057bde93738a7124dc41d6324f8abfe530a7264",
       "extract": "none",
       "strip_components": null,
       "bin": [
@@ -1314,14 +1314,14 @@
     },
     {
       "name": "mise",
-      "version": "2026.12.10",
+      "version": "2026.12.11",
       "description": "dev tools, env vars, task runner",
       "homepage": "https://mise.jdx.dev",
       "license": "MIT",
       "tags": [],
       "arch": "x64",
-      "url": "https://github.com/jdx/mise/releases/download/v2026.12.10/mise-v2026.12.10-windows-x64.zip",
-      "sha256": "90b88ee8a472536d1c13b41060e951d966923f3cc11490c5a5fa49326aa62e00",
+      "url": "https://github.com/jdx/mise/releases/download/v2026.12.11/mise-v2026.12.11-windows-x64.zip",
+      "sha256": "9918483f0ce7245391caee30dd227b8c54cb598799119987869adf1562d7a09b",
       "extract": "zip",
       "strip_components": 1,
       "bin": [
@@ -1506,14 +1506,14 @@
     },
     {
       "name": "ruff",
-      "version": "0.17.7",
+      "version": "0.17.8",
       "description": "An extremely fast Python linter and code formatter, written in Rust.",
       "homepage": "https://docs.astral.sh/ruff",
       "license": "MIT",
       "tags": [],
       "arch": "x64",
-      "url": "https://github.com/astral-sh/ruff/releases/download/0.17.7/ruff-x86_64-pc-windows-msvc.zip",
-      "sha256": "e19951c2aaa3df1a94259d2f56e02e3e7eeffa4d275c094b559d1adf9dd0d7a1",
+      "url": "https://github.com/astral-sh/ruff/releases/download/0.17.8/ruff-x86_64-pc-windows-msvc.zip",
+      "sha256": "ed862f3aa59beac013c20006dc283b2b8db9ffe2eae04d2fbe36e2ada9c2bed0",
       "extract": "zip",
       "strip_components": null,
       "bin": [
@@ -1797,14 +1797,14 @@
     },
     {
       "name": "uv",
-      "version": "0.13.17",
+      "version": "0.14.0",
       "description": "An extremely fast Python package and project manager, written in Rust.",
       "homepage": "https://docs.astral.sh/uv",
       "license": "Apache-2.0",
       "tags": [],
       "arch": "x64",
-      "url": "https://github.com/astral-sh/uv/releases/download/0.13.17/uv-x86_64-pc-windows-msvc.zip",
-      "sha256": "36f0b1614657755db8782842a627bc56f293a6275cfc5d14fa2d62b215646a55",
+      "url": "https://github.com/astral-sh/uv/releases/download/0.14.0/uv-x86_64-pc-windows-msvc.zip",
+      "sha256": "4599e5fcab7f4eb1c1524c2ead0a95f825971b5d32015cdc22477193b4b7e27f",
       "extract": "zip",
       "strip_components": null,
       "bin": [

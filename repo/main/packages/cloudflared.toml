@@ -1,12 +1,12 @@
 name = "cloudflared"
-version = "2026.12.1"
+version = "2026.12.2"
 description = "Cloudflare Tunnel client"
 homepage = "https://developers.cloudflare.com/cloudflare-one/networks/connectors/cloudflare-tunnel/"
 license = "Apache-2.0"
 tags = []
 arch = "x64"
-url = "https://github.com/cloudflare/cloudflared/releases/download/2026.12.1/cloudflared-windows-amd64.exe"
-sha256 = "a2d069c637a199e208a83fc38247ae7cccd128d90d2335ed74f31224cb83db3b"
+url = "https://github.com/cloudflare/cloudflared/releases/download/2026.12.2/cloudflared-windows-amd64.exe"
+sha256 = "6957105acaf646bd45a85f651057bde93738a7124dc41d6324f8abfe530a7264"
 extract = "none"
 fonts = []
 depends = []
