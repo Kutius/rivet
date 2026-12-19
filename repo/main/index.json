@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-18T09:16:37.460251400+00:00",
+  "generated_at": "2026-12-19T08:58:13.137763900+00:00",
   "packages": [
     {
       "name": "actionlint",
@@ -199,14 +199,14 @@
     },
     {
       "name": "bun",
-      "version": "1.4.5",
+      "version": "1.5.0",
       "description": "Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one",
       "homepage": "https://bun.com",
       "license": "",
       "tags": [],
       "arch": "x64",
-      "url": "https://github.com/oven-sh/bun/releases/download/bun-v1.4.5/bun-windows-x64.zip",
-      "sha256": "815ab45ec7f549abf87e6869584b506eab088e24225683957b7e150b47d6de30",
+      "url": "https://github.com/oven-sh/bun/releases/download/bun-v1.5.0/bun-windows-x64.zip",
+      "sha256": "a0d14cdac6a3b97cb232fa0786fd371f2634241067e3e6b7f0ed73dcb3054511",
       "extract": "zip",
       "strip_components": 1,
       "bin": [
@@ -363,7 +363,7 @@
     },
     {
       "name": "delta",
-      "version": "0.24.0",
+      "version": "0.25.0",
       "description": "Syntax-highlighting pager for git, diff, and grep output",
       "homepage": "https://github.com/dandavison/delta",
       "license": "MIT",
@@ -373,8 +373,8 @@
         "pager"
       ],
       "arch": "x64",
-      "url": "https://github.com/dandavison/delta/releases/download/0.24.0/delta-0.24.0-x86_64-pc-windows-msvc.zip",
-      "sha256": "d3eabed6232111769fc1fbe344ff09fd676b350d7ca93ebe876123590dc83b73",
+      "url": "https://github.com/dandavison/delta/releases/download/0.25.0/delta-0.25.0-x86_64-pc-windows-msvc.zip",
+      "sha256": "5f5a533507d1e201eff1653a08201a7abd2b04d7467cbf28531bca7520457dac",
       "extract": "zip",
       "strip_components": 1,
       "bin": [
@@ -943,14 +943,14 @@
     },
     {
       "name": "hadolint",
-      "version": "2.16.1",
+      "version": "2.17.0",
       "description": "Dockerfile linter, validate inline bash, written in Haskell",
       "homepage": "https://github.com/hadolint/hadolint",
       "license": "GPL-3.0",
       "tags": [],
       "arch": "x64",
-      "url": "https://github.com/hadolint/hadolint/releases/download/v2.16.1/hadolint-windows-x86_64.exe",
-      "sha256": "5a6143afe4def7cab2d0f7deb1038171ee16095c2a020df648fdb75d541301da",
+      "url": "https://github.com/hadolint/hadolint/releases/download/v2.17.0/hadolint-windows-x86_64.exe",
+      "sha256": "c091485e4f0aff4756fb55162f47de3188e052f80dcc2faf01b456ab3bd0795a",
       "extract": "none",
       "strip_components": null,
       "bin": [
@@ -1314,14 +1314,14 @@
     },
     {
       "name": "mise",
-      "version": "2026.12.11",
+      "version": "2026.12.12",
       "description": "dev tools, env vars, task runner",
       "homepage": "https://mise.jdx.dev",
       "license": "MIT",
       "tags": [],
       "arch": "x64",
-      "url": "https://github.com/jdx/mise/releases/download/v2026.12.11/mise-v2026.12.11-windows-x64.zip",
-      "sha256": "9918483f0ce7245391caee30dd227b8c54cb598799119987869adf1562d7a09b",
+      "url": "https://github.com/jdx/mise/releases/download/v2026.12.12/mise-v2026.12.12-windows-x64.zip",
+      "sha256": "7c84897e32925668b796173ad64267f27715bc69dc2b3f28999e62cfbcaa6eda",
       "extract": "zip",
       "strip_components": 1,
       "bin": [
@@ -1383,14 +1383,14 @@
     },
     {
       "name": "pnpm",
-      "version": "12.29.0",
+      "version": "12.30.1",
       "description": "Fast, disk space efficient package manager",
       "homepage": "https://pnpm.io",
       "license": "MIT",
       "tags": [],
       "arch": "x64",
-      "url": "https://github.com/pnpm/pnpm/releases/download/v12.29.0/pnpm-win32-x64.zip",
-      "sha256": "0b8b9573e705d006127853a4cc4f8214d549e112600ad07d0ac2041e2a197adb",
+      "url": "https://github.com/pnpm/pnpm/releases/download/v12.30.1/pnpm-win32-x64.zip",
+      "sha256": "90e7697be80a6ccc0d34cdd5cf69594060979a920553e4e0f8459edb44cd05ac",
       "extract": "zip",
       "strip_components": null,
       "bin": [
