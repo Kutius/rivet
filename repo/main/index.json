@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-19T08:58:13.137763900+00:00",
+  "generated_at": "2026-12-20T09:06:09.672815+00:00",
   "packages": [
     {
       "name": "actionlint",
@@ -1118,7 +1118,7 @@
     },
     {
       "name": "just",
-      "version": "1.59.0",
+      "version": "1.60.0",
       "description": "🤖 Just a command runner",
       "homepage": "https://just.systems",
       "license": "CC0-1.0",
@@ -1128,8 +1128,8 @@
         "cli"
       ],
       "arch": "x64",
-      "url": "https://github.com/casey/just/releases/download/1.59.0/just-1.59.0-x86_64-pc-windows-msvc.zip",
-      "sha256": "9c5463e2d0974e31bee71346aa5cbf19167de1585a4abc1bae7b3b04604ea9c0",
+      "url": "https://github.com/casey/just/releases/download/1.60.0/just-1.60.0-x86_64-pc-windows-msvc.zip",
+      "sha256": "a23fd42ff359286f4e5144c95d577c5dcda5f8ad4087c0c57ed03178c71adec0",
       "extract": "zip",
       "strip_components": null,
       "bin": [
@@ -1314,14 +1314,14 @@
     },
     {
       "name": "mise",
-      "version": "2026.12.12",
+      "version": "2026.12.14",
       "description": "dev tools, env vars, task runner",
       "homepage": "https://mise.jdx.dev",
       "license": "MIT",
       "tags": [],
       "arch": "x64",
-      "url": "https://github.com/jdx/mise/releases/download/v2026.12.12/mise-v2026.12.12-windows-x64.zip",
-      "sha256": "7c84897e32925668b796173ad64267f27715bc69dc2b3f28999e62cfbcaa6eda",
+      "url": "https://github.com/jdx/mise/releases/download/v2026.12.14/mise-v2026.12.14-windows-x64.zip",
+      "sha256": "8770a22f4506c69fce25b1e0ca0704129affa40546ac25c371baed54684db286",
       "extract": "zip",
       "strip_components": 1,
       "bin": [
@@ -1651,7 +1651,7 @@
     },
     {
       "name": "starship",
-      "version": "1.28.0",
+      "version": "1.28.1",
       "description": "☄🌌️  The minimal, blazing-fast, and infinitely customizable prompt for any shell!",
       "homepage": "https://starship.rs",
       "license": "ISC",
@@ -1661,8 +1661,8 @@
         "cli"
       ],
       "arch": "x64",
-      "url": "https://github.com/starship/starship/releases/download/v1.28.0/starship-x86_64-pc-windows-msvc.zip",
-      "sha256": "072c2829e53d009b32bfa11a176900c2e7ee8348245bcc5b48e4f283519be227",
+      "url": "https://github.com/starship/starship/releases/download/v1.28.1/starship-x86_64-pc-windows-msvc.zip",
+      "sha256": "902e7e321b0021e88a27d4faabd0d04798346a18721b857f139ef62e2d532601",
       "extract": "zip",
       "strip_components": null,
       "bin": [
