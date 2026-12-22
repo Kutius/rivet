@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-20T09:06:09.672815+00:00",
+  "generated_at": "2026-12-22T09:56:02.798746800+00:00",
   "packages": [
     {
       "name": "actionlint",
@@ -248,14 +248,14 @@
     },
     {
       "name": "cargo-binstall",
-      "version": "1.30.0",
+      "version": "1.31.0",
       "description": "Binary installation for rust projects",
       "homepage": "https://github.com/cargo-bins/cargo-binstall",
       "license": "GPL-3.0",
       "tags": [],
       "arch": "x64",
-      "url": "https://github.com/cargo-bins/cargo-binstall/releases/download/v1.30.0/cargo-binstall-x86_64-pc-windows-msvc.zip",
-      "sha256": "3e70541bcd136ad02c9391e87d385c475ada606940e86c49761ec00c6e7cfe4b",
+      "url": "https://github.com/cargo-bins/cargo-binstall/releases/download/v1.31.0/cargo-binstall-x86_64-pc-windows-msvc.zip",
+      "sha256": "bcda6107df07f74dd6bcf9163aedff2368e68dcbbe16c19af7df4b677ec8864d",
       "extract": "zip",
       "strip_components": null,
       "bin": [
@@ -483,14 +483,14 @@
     },
     {
       "name": "dprint",
-      "version": "0.67.1",
+      "version": "0.67.2",
       "description": "Pluggable and configurable code formatting platform that unifies all your formatters.",
       "homepage": "https://dprint.dev",
       "license": "MIT",
       "tags": [],
       "arch": "x64",
-      "url": "https://github.com/dprint/dprint/releases/download/0.67.1/dprint-x86_64-pc-windows-msvc.zip",
-      "sha256": "4445c286bcd014c72f2798f0a2390063caa6fbb78f49d7e54fa74b8c6f296073",
+      "url": "https://github.com/dprint/dprint/releases/download/0.67.2/dprint-x86_64-pc-windows-msvc.zip",
+      "sha256": "7ea575c27b43c69df531bb77cf9ae81e907e7d0e339433a75c477c5a4c40375b",
       "extract": "zip",
       "strip_components": null,
       "bin": [
@@ -1291,14 +1291,14 @@
     },
     {
       "name": "miller",
-      "version": "6.24.0",
+      "version": "6.25.0",
       "description": "Miller is like awk, sed, cut, join, and sort for name-indexed data such as CSV, TSV, and tabular JSON",
       "homepage": "https://miller.readthedocs.io",
       "license": "",
       "tags": [],
       "arch": "x64",
-      "url": "https://github.com/johnkerl/miller/releases/download/v6.24.0/miller-6.24.0-windows-amd64.zip",
-      "sha256": "c3f4bfc178b0263dc4cdb4d7da1cf605a16e0ee29b4b0efbce4f459101e5d189",
+      "url": "https://github.com/johnkerl/miller/releases/download/v6.25.0/miller-6.25.0-windows-amd64.zip",
+      "sha256": "89c0136de8a9af2dc4724b15126a57a97d2d7cfeaa34a9d08c1f4eb2bf63631c",
       "extract": "zip",
       "strip_components": 1,
       "bin": [
@@ -1314,14 +1314,14 @@
     },
     {
       "name": "mise",
-      "version": "2026.12.14",
+      "version": "2026.12.15",
       "description": "dev tools, env vars, task runner",
       "homepage": "https://mise.jdx.dev",
       "license": "MIT",
       "tags": [],
       "arch": "x64",
-      "url": "https://github.com/jdx/mise/releases/download/v2026.12.14/mise-v2026.12.14-windows-x64.zip",
-      "sha256": "8770a22f4506c69fce25b1e0ca0704129affa40546ac25c371baed54684db286",
+      "url": "https://github.com/jdx/mise/releases/download/v2026.12.15/mise-v2026.12.15-windows-x64.zip",
+      "sha256": "4345c17c966052197a368ec7c25effeb249760c6ecf9158955a63318600303db",
       "extract": "zip",
       "strip_components": 1,
       "bin": [
