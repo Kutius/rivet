@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-23T09:41:16.853510300+00:00",
+  "generated_at": "2026-12-24T09:57:42.826753500+00:00",
   "packages": [
     {
       "name": "actionlint",
@@ -1314,14 +1314,14 @@
     },
     {
       "name": "mise",
-      "version": "2026.12.15",
+      "version": "2026.12.16",
       "description": "dev tools, env vars, task runner",
       "homepage": "https://mise.jdx.dev",
       "license": "MIT",
       "tags": [],
       "arch": "x64",
-      "url": "https://github.com/jdx/mise/releases/download/v2026.12.15/mise-v2026.12.15-windows-x64.zip",
-      "sha256": "4345c17c966052197a368ec7c25effeb249760c6ecf9158955a63318600303db",
+      "url": "https://github.com/jdx/mise/releases/download/v2026.12.16/mise-v2026.12.16-windows-x64.zip",
+      "sha256": "ae81de5ebda7814c01562091dddf047068d65a78d4dc3517445b7ada71172619",
       "extract": "zip",
       "strip_components": 1,
       "bin": [
@@ -1625,14 +1625,14 @@
     },
     {
       "name": "sqlc",
-      "version": "1.31.1",
+      "version": "1.32.0",
       "description": "Generate type-safe code from SQL",
       "homepage": "https://sqlc.dev",
       "license": "MIT",
       "tags": [],
       "arch": "x64",
-      "url": "https://github.com/sqlc-dev/sqlc/releases/download/v1.31.1/sqlc_1.31.1_windows_amd64.zip",
-      "sha256": "352711fa7dcb05dcdfefca0ad71b2c9a74fd090f8d7fc609419de4cbc725429f",
+      "url": "https://github.com/sqlc-dev/sqlc/releases/download/v1.32.0/sqlc_1.32.0_windows_amd64.zip",
+      "sha256": "18cd7fc354f8c46fd0a2d1c66c13747793237c3788984706394a2233696bfc57",
       "extract": "zip",
       "strip_components": null,
       "bin": [
