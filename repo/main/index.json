@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-24T09:57:42.826753500+00:00",
+  "generated_at": "2026-12-25T10:01:03.726111100+00:00",
   "packages": [
     {
       "name": "actionlint",
@@ -149,7 +149,7 @@
     },
     {
       "name": "bottom",
-      "version": "0.15.0",
+      "version": "0.16.0",
       "description": "Yet another cross-platform graphical process/system monitor.",
       "homepage": "https://bottom.pages.dev",
       "license": "MIT",
@@ -159,8 +159,8 @@
         "tui"
       ],
       "arch": "x64",
-      "url": "https://github.com/ClementTsang/bottom/releases/download/0.15.0/bottom_x86_64-pc-windows-msvc.zip",
-      "sha256": "aeff72e355116516d2583f34348e31f60c5899e394a08eeda79a2bdb361e27bd",
+      "url": "https://github.com/ClementTsang/bottom/releases/download/0.16.0/bottom_x86_64-pc-windows-msvc.zip",
+      "sha256": "0d35d771fade51a04649c464530b42ba69d2820aae50568c5c94c5866d8799af",
       "extract": "zip",
       "strip_components": null,
       "bin": [
@@ -1314,14 +1314,14 @@
     },
     {
       "name": "mise",
-      "version": "2026.12.16",
+      "version": "2026.12.17",
       "description": "dev tools, env vars, task runner",
       "homepage": "https://mise.jdx.dev",
       "license": "MIT",
       "tags": [],
       "arch": "x64",
-      "url": "https://github.com/jdx/mise/releases/download/v2026.12.16/mise-v2026.12.16-windows-x64.zip",
-      "sha256": "ae81de5ebda7814c01562091dddf047068d65a78d4dc3517445b7ada71172619",
+      "url": "https://github.com/jdx/mise/releases/download/v2026.12.17/mise-v2026.12.17-windows-x64.zip",
+      "sha256": "9d2d613e68016cfb18301b162655628c05de604148d6f0079bbd5e854fc301c9",
       "extract": "zip",
       "strip_components": 1,
       "bin": [
