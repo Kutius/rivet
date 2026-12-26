@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-25T10:01:03.726111100+00:00",
+  "generated_at": "2026-12-26T09:32:08.988831800+00:00",
   "packages": [
     {
       "name": "actionlint",
@@ -149,7 +149,7 @@
     },
     {
       "name": "bottom",
-      "version": "0.16.0",
+      "version": "0.16.1",
       "description": "Yet another cross-platform graphical process/system monitor.",
       "homepage": "https://bottom.pages.dev",
       "license": "MIT",
@@ -159,8 +159,8 @@
         "tui"
       ],
       "arch": "x64",
-      "url": "https://github.com/ClementTsang/bottom/releases/download/0.16.0/bottom_x86_64-pc-windows-msvc.zip",
-      "sha256": "0d35d771fade51a04649c464530b42ba69d2820aae50568c5c94c5866d8799af",
+      "url": "https://github.com/ClementTsang/bottom/releases/download/0.16.1/bottom_x86_64-pc-windows-msvc.zip",
+      "sha256": "f6cdb5cff471340a28ed4e9b0b770b3bcda0940a579b6dc5b8e42b49b454d0f9",
       "extract": "zip",
       "strip_components": null,
       "bin": [
@@ -1195,14 +1195,14 @@
     },
     {
       "name": "lazygit",
-      "version": "0.68.0",
+      "version": "0.69.0",
       "description": "simple terminal UI for git commands",
       "homepage": "https://github.com/jesseduffield/lazygit",
       "license": "MIT",
       "tags": [],
       "arch": "x64",
-      "url": "https://github.com/jesseduffield/lazygit/releases/download/v0.68.0/lazygit_0.68.0_windows_x86_64.zip",
-      "sha256": "b8268b59245b7c78267137000194ff23c9072c9d7797689b82f8c7f67e1687b8",
+      "url": "https://github.com/jesseduffield/lazygit/releases/download/v0.69.0/lazygit_0.69.0_windows_x86_64.zip",
+      "sha256": "b21659ec3ce50d03a357dcf07da1404ecea6cadf98af46672d299d46c0336a96",
       "extract": "zip",
       "strip_components": null,
       "bin": [
@@ -1314,14 +1314,14 @@
     },
     {
       "name": "mise",
-      "version": "2026.12.17",
+      "version": "2026.12.18",
       "description": "dev tools, env vars, task runner",
       "homepage": "https://mise.jdx.dev",
       "license": "MIT",
       "tags": [],
       "arch": "x64",
-      "url": "https://github.com/jdx/mise/releases/download/v2026.12.17/mise-v2026.12.17-windows-x64.zip",
-      "sha256": "9d2d613e68016cfb18301b162655628c05de604148d6f0079bbd5e854fc301c9",
+      "url": "https://github.com/jdx/mise/releases/download/v2026.12.18/mise-v2026.12.18-windows-x64.zip",
+      "sha256": "6d172ed81c93cca21e40afd742a1a53e430bd5ad14ce19a2ccfe02aff9dd9324",
       "extract": "zip",
       "strip_components": 1,
       "bin": [
@@ -1383,14 +1383,14 @@
     },
     {
       "name": "pnpm",
-      "version": "12.30.1",
+      "version": "12.31.0",
       "description": "Fast, disk space efficient package manager",
       "homepage": "https://pnpm.io",
       "license": "MIT",
       "tags": [],
       "arch": "x64",
-      "url": "https://github.com/pnpm/pnpm/releases/download/v12.30.1/pnpm-win32-x64.zip",
-      "sha256": "90e7697be80a6ccc0d34cdd5cf69594060979a920553e4e0f8459edb44cd05ac",
+      "url": "https://github.com/pnpm/pnpm/releases/download/v12.31.0/pnpm-win32-x64.zip",
+      "sha256": "2ea653d3624705a915eb0e3b142909c54fd0fd49ab0398e3e5fff78f464bff31",
       "extract": "zip",
       "strip_components": null,
       "bin": [

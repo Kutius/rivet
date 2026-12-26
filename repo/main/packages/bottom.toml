@@ -1,5 +1,5 @@
 name = "bottom"
-version = "0.16.0"
+version = "0.16.1"
 description = "Yet another cross-platform graphical process/system monitor."
 homepage = "https://bottom.pages.dev"
 license = "MIT"
@@ -9,8 +9,8 @@ tags = [
     "tui",
 ]
 arch = "x64"
-url = "https://github.com/ClementTsang/bottom/releases/download/0.16.0/bottom_x86_64-pc-windows-msvc.zip"
-sha256 = "0d35d771fade51a04649c464530b42ba69d2820aae50568c5c94c5866d8799af"
+url = "https://github.com/ClementTsang/bottom/releases/download/0.16.1/bottom_x86_64-pc-windows-msvc.zip"
+sha256 = "f6cdb5cff471340a28ed4e9b0b770b3bcda0940a579b6dc5b8e42b49b454d0f9"
 extract = "zip"
 fonts = []
 depends = []
