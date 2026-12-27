@@ -1,5 +1,5 @@
 name = "fzf"
-version = "0.76.0"
+version = "0.77.0"
 description = "General-purpose command-line fuzzy finder"
 homepage = "https://github.com/junegunn/fzf"
 license = "MIT"
@@ -9,8 +9,8 @@ tags = [
     "cli",
 ]
 arch = "x64"
-url = "https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf-0.76.0-windows_amd64.zip"
-sha256 = "5d6a8aa923a912ca29e06e954387f7fae12db33e65d8b3600e370c2657763c42"
+url = "https://github.com/junegunn/fzf/releases/download/v0.77.0/fzf-0.77.0-windows_amd64.zip"
+sha256 = "1b2336e0bc52dad38772a1139f6fdd902cf8bd660f2fd0a955e4c504029b4dfc"
 extract = "zip"
 fonts = []
 depends = []
