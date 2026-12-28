@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-27T09:55:58.845295400+00:00",
+  "generated_at": "2026-12-28T10:58:52.485812600+00:00",
   "packages": [
     {
       "name": "actionlint",
@@ -943,14 +943,14 @@
     },
     {
       "name": "hadolint",
-      "version": "2.17.0",
+      "version": "2.18.0",
       "description": "Dockerfile linter, validate inline bash, written in Haskell",
       "homepage": "https://github.com/hadolint/hadolint",
       "license": "GPL-3.0",
       "tags": [],
       "arch": "x64",
-      "url": "https://github.com/hadolint/hadolint/releases/download/v2.17.0/hadolint-windows-x86_64.exe",
-      "sha256": "c091485e4f0aff4756fb55162f47de3188e052f80dcc2faf01b456ab3bd0795a",
+      "url": "https://github.com/hadolint/hadolint/releases/download/v2.18.0/hadolint-windows-x86_64.exe",
+      "sha256": "c169a2c76124487714ccb27c52eef47399b88440cb2b4953053df7ebb114bff1",
       "extract": "none",
       "strip_components": null,
       "bin": [
@@ -1314,14 +1314,14 @@
     },
     {
       "name": "mise",
-      "version": "2026.12.19",
+      "version": "2026.12.20",
       "description": "dev tools, env vars, task runner",
       "homepage": "https://mise.jdx.dev",
       "license": "MIT",
       "tags": [],
       "arch": "x64",
-      "url": "https://github.com/jdx/mise/releases/download/v2026.12.19/mise-v2026.12.19-windows-x64.zip",
-      "sha256": "c381eb0de2044dac9c2eb7e42702ff00987e7d14dc8e65d282098d7e51f61309",
+      "url": "https://github.com/jdx/mise/releases/download/v2026.12.20/mise-v2026.12.20-windows-x64.zip",
+      "sha256": "2c437eb62c66ad244565dd5b18389ce8eda476caf8bd1f4468b156c6cbf5fa44",
       "extract": "zip",
       "strip_components": 1,
       "bin": [
@@ -1820,7 +1820,7 @@
     },
     {
       "name": "watchexec",
-      "version": "2.9.1",
+      "version": "2.10.0",
       "description": "Executes commands in response to file modifications",
       "homepage": "https://watchexec.github.io",
       "license": "Apache-2.0",
@@ -1830,8 +1830,8 @@
         "cli"
       ],
       "arch": "x64",
-      "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-x86_64-pc-windows-msvc.zip",
-      "sha256": "859e5fc095ee7d1aa7d0880576d63d91396b665aac570f1a9658cb401b44eb22",
+      "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-x86_64-pc-windows-msvc.zip",
+      "sha256": "a76a5823c06197e0703d4f72e912e20e77ddff8968b9a9cb26c16dff4679c3aa",
       "extract": "zip",
       "strip_components": 1,
       "bin": [
