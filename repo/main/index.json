@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-28T10:58:52.485812600+00:00",
+  "generated_at": "2026-12-29T10:33:47.301878800+00:00",
   "packages": [
     {
       "name": "actionlint",
@@ -802,14 +802,14 @@
     },
     {
       "name": "glow",
-      "version": "3.1.0",
+      "version": "3.1.1",
       "description": "Render markdown on the CLI, with pizzazz! 💅🏻",
       "homepage": "https://github.com/charmbracelet/glow",
       "license": "MIT",
       "tags": [],
       "arch": "x64",
-      "url": "https://github.com/charmbracelet/glow/releases/download/v3.1.0/glow_3.1.0_Windows_x86_64.zip",
-      "sha256": "343b25c1d1942b42713822a5fcfdfe39fba2eb9059e190729c5d45e0307990ff",
+      "url": "https://github.com/charmbracelet/glow/releases/download/v3.1.1/glow_3.1.1_Windows_x86_64.zip",
+      "sha256": "af5dd88ac140a36bbcd5810b239fd3de09ea33cc85e1aec425f870fdca961c95",
       "extract": "zip",
       "strip_components": 1,
       "bin": [
@@ -1314,14 +1314,14 @@
     },
     {
       "name": "mise",
-      "version": "2026.12.20",
+      "version": "2026.12.21",
       "description": "dev tools, env vars, task runner",
       "homepage": "https://mise.jdx.dev",
       "license": "MIT",
       "tags": [],
       "arch": "x64",
-      "url": "https://github.com/jdx/mise/releases/download/v2026.12.20/mise-v2026.12.20-windows-x64.zip",
-      "sha256": "2c437eb62c66ad244565dd5b18389ce8eda476caf8bd1f4468b156c6cbf5fa44",
+      "url": "https://github.com/jdx/mise/releases/download/v2026.12.21/mise-v2026.12.21-windows-x64.zip",
+      "sha256": "cd61eee8a286b7f211de6b9da6359cb4b143fd95356f5807f1242240217e4004",
       "extract": "zip",
       "strip_components": 1,
       "bin": [
