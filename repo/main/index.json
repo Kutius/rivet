@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-29T10:33:47.301878800+00:00",
+  "generated_at": "2026-12-30T10:26:04.351609800+00:00",
   "packages": [
     {
       "name": "actionlint",
@@ -363,7 +363,7 @@
     },
     {
       "name": "delta",
-      "version": "0.25.0",
+      "version": "0.26.3",
       "description": "Syntax-highlighting pager for git, diff, and grep output",
       "homepage": "https://github.com/dandavison/delta",
       "license": "MIT",
@@ -373,8 +373,8 @@
         "pager"
       ],
       "arch": "x64",
-      "url": "https://github.com/dandavison/delta/releases/download/0.25.0/delta-0.25.0-x86_64-pc-windows-msvc.zip",
-      "sha256": "5f5a533507d1e201eff1653a08201a7abd2b04d7467cbf28531bca7520457dac",
+      "url": "https://github.com/dandavison/delta/releases/download/0.26.3/delta-0.26.3-x86_64-pc-windows-msvc.zip",
+      "sha256": "84f9f47b4cb8d2bb91f15969af45b76dcf2dfc66645b00beadb1b85dfa572f18",
       "extract": "zip",
       "strip_components": 1,
       "bin": [
@@ -943,14 +943,14 @@
     },
     {
       "name": "hadolint",
-      "version": "2.18.0",
+      "version": "2.19.0",
       "description": "Dockerfile linter, validate inline bash, written in Haskell",
       "homepage": "https://github.com/hadolint/hadolint",
       "license": "GPL-3.0",
       "tags": [],
       "arch": "x64",
-      "url": "https://github.com/hadolint/hadolint/releases/download/v2.18.0/hadolint-windows-x86_64.exe",
-      "sha256": "c169a2c76124487714ccb27c52eef47399b88440cb2b4953053df7ebb114bff1",
+      "url": "https://github.com/hadolint/hadolint/releases/download/v2.19.0/hadolint-windows-x86_64.exe",
+      "sha256": "38473ffdb2a6b6407398b7855707607ab0ca80be3de9c2a057878c7c4a6c572e",
       "extract": "none",
       "strip_components": null,
       "bin": [
