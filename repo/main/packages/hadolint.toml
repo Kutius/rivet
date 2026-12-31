@@ -1,12 +1,12 @@
 name = "hadolint"
-version = "2.19.0"
+version = "2.20.0"
 description = "Dockerfile linter, validate inline bash, written in Haskell"
 homepage = "https://github.com/hadolint/hadolint"
 license = "GPL-3.0"
 tags = []
 arch = "x64"
-url = "https://github.com/hadolint/hadolint/releases/download/v2.19.0/hadolint-windows-x86_64.exe"
-sha256 = "38473ffdb2a6b6407398b7855707607ab0ca80be3de9c2a057878c7c4a6c572e"
+url = "https://github.com/hadolint/hadolint/releases/download/v2.20.0/hadolint-windows-x86_64.exe"
+sha256 = "53abab1340c7613921c3a12d9fa1ef348c28e200e7986ac5e27cf370cef4c4bb"
 extract = "none"
 fonts = []
 depends = []
