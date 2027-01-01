@@ -1,12 +1,12 @@
 name = "gojq"
-version = "0.12.21"
+version = "0.12.22"
 description = "Pure Go implementation of jq"
 homepage = "https://github.com/itchyny/gojq"
 license = "MIT"
 tags = []
 arch = "x64"
-url = "https://github.com/itchyny/gojq/releases/download/v0.12.21/gojq_v0.12.21_windows_amd64.zip"
-sha256 = "14526e40c8f35bef513b314c5c48caef855dd968ca835c768e1bbdfb21d7a305"
+url = "https://github.com/itchyny/gojq/releases/download/v0.12.22/gojq_v0.12.22_windows_amd64.zip"
+sha256 = "1bd46ed272584de853f5e919336263f6b52628457323d8c6ef3275dfe834f604"
 extract = "zip"
 strip_components = 1
 fonts = []

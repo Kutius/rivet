@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-31T10:21:25.467456300+00:00",
+  "generated_at": "2027-01-01T10:47:44.877849400+00:00",
   "packages": [
     {
       "name": "actionlint",
@@ -848,14 +848,14 @@
     },
     {
       "name": "gojq",
-      "version": "0.12.21",
+      "version": "0.12.22",
       "description": "Pure Go implementation of jq",
       "homepage": "https://github.com/itchyny/gojq",
       "license": "MIT",
       "tags": [],
       "arch": "x64",
-      "url": "https://github.com/itchyny/gojq/releases/download/v0.12.21/gojq_v0.12.21_windows_amd64.zip",
-      "sha256": "14526e40c8f35bef513b314c5c48caef855dd968ca835c768e1bbdfb21d7a305",
+      "url": "https://github.com/itchyny/gojq/releases/download/v0.12.22/gojq_v0.12.22_windows_amd64.zip",
+      "sha256": "1bd46ed272584de853f5e919336263f6b52628457323d8c6ef3275dfe834f604",
       "extract": "zip",
       "strip_components": 1,
       "bin": [
@@ -1314,14 +1314,14 @@
     },
     {
       "name": "mise",
-      "version": "2026.12.22",
+      "version": "2026.12.23",
       "description": "dev tools, env vars, task runner",
       "homepage": "https://mise.jdx.dev",
       "license": "MIT",
       "tags": [],
       "arch": "x64",
-      "url": "https://github.com/jdx/mise/releases/download/v2026.12.22/mise-v2026.12.22-windows-x64.zip",
-      "sha256": "a9686bc4b07b2cc3c8e400491ee571ab87936ce71622382e22cc5ff8a0c6afa1",
+      "url": "https://github.com/jdx/mise/releases/download/v2026.12.23/mise-v2026.12.23-windows-x64.zip",
+      "sha256": "8b39a301da966a0b9f1055abceac9791ef99608f83fd547ca9304b2253c9d974",
       "extract": "zip",
       "strip_components": 1,
       "bin": [
@@ -1747,14 +1747,14 @@
     },
     {
       "name": "typos",
-      "version": "1.53.0",
+      "version": "1.54.0",
       "description": "Source code spell checker",
       "homepage": "https://github.com/crate-ci/typos",
       "license": "Apache-2.0",
       "tags": [],
       "arch": "x64",
-      "url": "https://github.com/crate-ci/typos/releases/download/v1.53.0/typos-v1.53.0-x86_64-pc-windows-msvc.zip",
-      "sha256": "275d91f4f695cd26a1f296154e4073ff1efbbe7ebbdd6d041ed5cd5dd96ebf1b",
+      "url": "https://github.com/crate-ci/typos/releases/download/v1.54.0/typos-v1.54.0-x86_64-pc-windows-msvc.zip",
+      "sha256": "37c04ce3b64345871fe12f13702cb060db609b6d7b9aa7ce617630da293a5dea",
       "extract": "zip",
       "strip_components": null,
       "bin": [
@@ -1847,7 +1847,7 @@
     },
     {
       "name": "xh",
-      "version": "0.26.3",
+      "version": "0.26.4",
       "description": "Friendly and fast tool for sending HTTP requests",
       "homepage": "https://github.com/ducaale/xh",
       "license": "MIT",
@@ -1857,8 +1857,8 @@
         "cli"
       ],
       "arch": "x64",
-      "url": "https://github.com/ducaale/xh/releases/download/v0.26.3/xh-v0.26.3-x86_64-pc-windows-msvc.zip",
-      "sha256": "23d92fd78ff6a93c4e1c4de3a6b614bb8a31999acb441793630bcc37f9cd6c45",
+      "url": "https://github.com/ducaale/xh/releases/download/v0.26.4/xh-v0.26.4-x86_64-pc-windows-msvc.zip",
+      "sha256": "9b2e46097c61f364b25049642638009f9fc7bde6e1bab7e48bf42cfbd57fe6cf",
       "extract": "zip",
       "strip_components": 1,
       "bin": [
