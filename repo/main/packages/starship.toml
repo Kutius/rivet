@@ -1,5 +1,5 @@
 name = "starship"
-version = "1.28.1"
+version = "1.28.2"
 description = "☄🌌️  The minimal, blazing-fast, and infinitely customizable prompt for any shell!"
 homepage = "https://starship.rs"
 license = "ISC"
@@ -9,8 +9,8 @@ tags = [
     "cli",
 ]
 arch = "x64"
-url = "https://github.com/starship/starship/releases/download/v1.28.1/starship-x86_64-pc-windows-msvc.zip"
-sha256 = "902e7e321b0021e88a27d4faabd0d04798346a18721b857f139ef62e2d532601"
+url = "https://github.com/starship/starship/releases/download/v1.28.2/starship-x86_64-pc-windows-msvc.zip"
+sha256 = "485248c6d45ce5f5ecf05bac783bfadfd2f86dc65d3b9b393d99843eb1c869d3"
 extract = "zip"
 fonts = []
 depends = []
